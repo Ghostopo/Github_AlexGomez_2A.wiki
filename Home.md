@@ -1,2 +1,2 @@
-![Foto](http://i.imgur.com/tMVII.png)
+![Foto]()
 Sujeto |
