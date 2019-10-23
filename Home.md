@@ -2,7 +2,7 @@
 
 ## Razas
 
-### [Humanos]()
+### [Humanos](Humanos)
 
 | Greenlander | Schorchlander
 |------------|:--------:|
