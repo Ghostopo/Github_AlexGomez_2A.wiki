@@ -5,6 +5,9 @@
 ## Razas
 
 ### [Humanos](Humanos)
+### [Hives](Hives)
+### [Sheks](Sheks)
+### [Skeletons](Skeletons)
 
 
 
