@@ -1,0 +1,1 @@
+![Hive Prince](https://vignette.wikia.nocookie.net/kenshi/images/d/d8/Hive_Prince-0.PNG/revision/latest?cb=20170614121942)
